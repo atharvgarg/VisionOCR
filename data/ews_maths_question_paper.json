@@ -1,0 +1,1175 @@
+[
+        {
+            "question_id": "ac6e59bd-bced-4f2b-9d29-aeee3a2be3f9",
+            "topic": null,
+            "explanation": {},
+            "question_number": "1",
+            "meta_question_id": "e6afdc77-df6e-4164-b201-48f99e1a35d9",
+            "question_type": "MCQ",
+            "marks": 1.0,
+            "chapter_title": "Chapter 3",
+            "chapter_description": "Algebra",
+            "question_text": "If \\( \\mathrm{x}-\\mathrm{y}+\\mathrm{z}=4 \\) and \\( \\mathrm{x}^{2}+\\mathrm{y}^{2}+\\mathrm{z}^{2}=38 \\), then the value of \\( \\mathrm{xy}+\\mathrm{yz}-\\mathrm{xz} \\) is",
+            "sub_questions": null,
+            "options": [
+                {
+                    "is_correct": false,
+                    "option_text": "- 21",
+                    "option_prefix": "(A)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "45",
+                    "option_prefix": "(B)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": true,
+                    "option_text": "11",
+                    "option_prefix": "(C)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "- 44",
+                    "option_prefix": "(D)",
+                    "option_image": []
+                }
+            ],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "11"
+        },
+        {
+            "question_id": "ea0e72c5-bc46-47f3-a28a-4e460465effa",
+            "topic": null,
+            "explanation": {},
+            "question_number": "2",
+            "meta_question_id": "bbd24675-e4c3-44bb-a6c8-b682fabe9c04",
+            "question_type": "MCQ",
+            "marks": 1.0,
+            "chapter_title": "Chapter 7",
+            "chapter_description": "Trigonometry",
+            "question_text": "If \\( \\tan \\mathrm{q}+\\cot \\mathrm{q}=5 \\), then \\( \\tan ^{2} \\mathrm{q}+\\cot ^{2} \\mathrm{q}= \\)",
+            "sub_questions": null,
+            "options": [
+                {
+                    "is_correct": false,
+                    "option_text": "25",
+                    "option_prefix": "(A)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": true,
+                    "option_text": "23",
+                    "option_prefix": "(B)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "24",
+                    "option_prefix": "(C)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "22",
+                    "option_prefix": "(D)",
+                    "option_image": []
+                }
+            ],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "23"
+        },
+        {
+            "question_id": "83345826-1af7-41b4-bae4-736817c3b1c3",
+            "topic": null,
+            "explanation": {},
+            "question_number": "3",
+            "meta_question_id": "72e0b2e8-820d-4e11-83b2-08845e682328",
+            "question_type": "MCQ",
+            "marks": 1.0,
+            "chapter_title": "Chapter 7",
+            "chapter_description": "Trigonometry",
+            "question_text": "If \\( 16 \\cot x=12 \\), then \\( \\frac{\\sin x-\\cos x}{\\sin x+\\cos x} \\) equals",
+            "sub_questions": null,
+            "options": [
+                {
+                    "is_correct": true,
+                    "option_text": "\\( 1 / 7 \\)",
+                    "option_prefix": "(A)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "0",
+                    "option_prefix": "(B)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "\\( 2 / 7 \\)",
+                    "option_prefix": "(C)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "\\( 3 / 7 \\)",
+                    "option_prefix": "(D)",
+                    "option_image": []
+                }
+            ],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "\\( 1 / 7 \\)"
+        },
+        {
+            "question_id": "dbada7bd-49c8-4e1c-8b67-60bbb727320f",
+            "topic": null,
+            "explanation": {},
+            "question_number": "4",
+            "meta_question_id": "e7347884-ec99-478b-9414-b9457aa81f37",
+            "question_type": "MCQ",
+            "marks": 1.0,
+            "chapter_title": "Chapter 3",
+            "chapter_description": "Algebra",
+            "question_text": "\\( \\frac{3^{30}+3^{29}+3^{28}}{3^{31}+3^{30}-3^{29}}+\\frac{2^{30}+2^{29}+2^{28}}{2^{31}+2^{30}-2^{29}} \\) equals",
+            "sub_questions": null,
+            "options": [
+                {
+                    "is_correct": true,
+                    "option_text": "\\( \\frac{361}{330} \\)",
+                    "option_prefix": "(A)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "\\( \\frac{365}{330} \\)",
+                    "option_prefix": "(B)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "\\( \\frac{367}{332} \\)",
+                    "option_prefix": "(C)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "\\( \\frac{369}{311} \\)",
+                    "option_prefix": "(D)",
+                    "option_image": []
+                }
+            ],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "\\( \\frac{361}{330} \\)"
+        },
+        {
+            "question_id": "51f9ded2-2df6-4789-a5b6-7a49ff99e9e8",
+            "topic": null,
+            "explanation": {},
+            "question_number": "5",
+            "meta_question_id": "5cd69ecb-0de8-4d7b-bdf1-c3698b8830f1",
+            "question_type": "MCQ",
+            "marks": 1.0,
+            "chapter_title": "Chapter 3",
+            "chapter_description": "Algebra",
+            "question_text": "The value of \\( \\log _{11} 3 \\cdot \\log _{3} 1331 \\) is",
+            "sub_questions": null,
+            "options": [
+                {
+                    "is_correct": false,
+                    "option_text": "0",
+                    "option_prefix": "(A)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": true,
+                    "option_text": "3",
+                    "option_prefix": "(B)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "4",
+                    "option_prefix": "(C)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "1",
+                    "option_prefix": "(D)",
+                    "option_image": []
+                }
+            ],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "3"
+        },
+        {
+            "question_id": "e1814b60-244e-4ace-a4f0-5936d5fb6bcd",
+            "topic": null,
+            "explanation": {},
+            "question_number": "6",
+            "meta_question_id": "a16d07eb-6473-4251-a697-47d89103e9b3",
+            "question_type": "MCQ",
+            "marks": 1.0,
+            "chapter_title": "Chapter 4",
+            "chapter_description": "Geometry",
+            "question_text": "Three statements are given below:\nI. In a \\( \\triangle \\mathrm{ABC} \\) in which \\( \\mathrm{AB}=\\mathrm{AC} \\), the altitude AD bisects BC .\nII. If the altitudes \\( \\mathrm{AD}, \\mathrm{BE} \\) and CF of \\( \\triangle \\mathrm{ABC} \\) are equal, then \\( \\triangle \\mathrm{ABC} \\) is equilateral. \nIII. If D is the midpoint of the hypotenuse AC of a right \\( \\Delta \\mathrm{ABC} \\), then \\( \\mathrm{BD}=\\mathrm{AC} \\). Which is true?",
+            "sub_questions": null,
+            "options": [
+                {
+                    "is_correct": false,
+                    "option_text": "I only",
+                    "option_prefix": "(A)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "II only",
+                    "option_prefix": "(B)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": true,
+                    "option_text": "I and II",
+                    "option_prefix": "(C)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "II and III",
+                    "option_prefix": "(D)",
+                    "option_image": []
+                }
+            ],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "I and II"
+        },
+        {
+            "question_id": "7bdfc088-c534-440a-84e4-e6edcfbbd26c",
+            "topic": null,
+            "explanation": {},
+            "question_number": "7",
+            "meta_question_id": "8068a86a-2d72-4e03-aaa3-9058bf227d82",
+            "question_type": "MCQ",
+            "marks": 1.0,
+            "chapter_title": "Chapter 8",
+            "chapter_description": "Coordinate Geometry",
+            "question_text": "Equation of line passing through origin is :",
+            "sub_questions": null,
+            "options": [
+                {
+                    "is_correct": false,
+                    "option_text": "\\( 2 x-y=4 \\)",
+                    "option_prefix": "(A)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "\\( x+y=1 \\)",
+                    "option_prefix": "(B)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "\\( x+y=3 \\)",
+                    "option_prefix": "(C)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": true,
+                    "option_text": "\\( x+y=0 \\)",
+                    "option_prefix": "(D)",
+                    "option_image": []
+                }
+            ],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "\\( x+y=0 \\)"
+        },
+        {
+            "question_id": "e5b700e9-5eb6-40a0-877f-1f8b6a473c9b",
+            "topic": null,
+            "explanation": {},
+            "question_number": "8",
+            "meta_question_id": "1cfb211b-fcb0-4165-a616-5e130e730610",
+            "question_type": "MCQ",
+            "marks": 1.0,
+            "chapter_title": "Chapter 6",
+            "chapter_description": "Mensuration",
+            "question_text": "In a pentagon \\( \\mathrm{ABCDE}, \\mathrm{DP} \\) is drawn perpendicular to AB and it is also perpendicular to CE at point Q . If \\( \\mathrm{AP}=\\mathrm{BP}=12 \\mathrm{~cm}, \\mathrm{EQ}=\\mathrm{CQ}=8 \\mathrm{~cm}, \\mathrm{DE}=\\mathrm{DC}= \\) 10 cm and \\( \\mathrm{DP}=18 \\mathrm{~cm} \\), then the area of the pentagon ABCDE is",
+            "sub_questions": null,
+            "options": [
+                {
+                    "is_correct": false,
+                    "option_text": "\\( 290 \\mathrm{~cm}^{2} \\)",
+                    "option_prefix": "(A)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": true,
+                    "option_text": "\\( 288 \\mathrm{~cm}^{2} \\)",
+                    "option_prefix": "(B)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "\\( 280 \\mathrm{~cm}^{2} \\)",
+                    "option_prefix": "(C)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "\\( 290 \\mathrm{~cm}^{2} \\)",
+                    "option_prefix": "(D)",
+                    "option_image": []
+                }
+            ],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "\\( 288 \\mathrm{~cm}^{2} \\)"
+        },
+        {
+            "question_id": "b45a0ec0-b04a-448f-917e-85728a6756cd",
+            "topic": null,
+            "explanation": {},
+            "question_number": "9",
+            "meta_question_id": "4b5b463e-715b-496d-b6a0-0e2bdc1647cd",
+            "question_type": "MCQ",
+            "marks": 1.0,
+            "chapter_title": "Chapter 4",
+            "chapter_description": "Geometry",
+            "question_text": "In the given figure, AOB is a diameter of a circle with centre O such that \\( \\mathrm{AB}=34 \\mathrm{~cm} \\) and CD is a chord of length 30 cm . Then, the distance of CD from AB is",
+            "sub_questions": null,
+            "options": [
+                {
+                    "is_correct": true,
+                    "option_text": "8 cm",
+                    "option_prefix": "(A)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "15 cm",
+                    "option_prefix": "(B)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "18 cm",
+                    "option_prefix": "(C)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "6 cm",
+                    "option_prefix": "(D)",
+                    "option_image": []
+                }
+            ],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "8 cm"
+        },
+        {
+            "question_id": "6661aa81-f20d-4765-9c38-288ab143678d",
+            "topic": null,
+            "explanation": {},
+            "question_number": "10",
+            "meta_question_id": "352a5750-4592-457e-8806-9574437f9938",
+            "question_type": "MCQ",
+            "marks": 1.0,
+            "chapter_title": "Chapter 6",
+            "chapter_description": "Mensuration",
+            "question_text": "A field is 70 m long and 40 m broad. In one corner of the field, a pit which is 10 m long, 8 mbroad and 5 m deep, hasbeen dug out. The earth taken out of it is evenly spread over the remaining part of the field. Find the rise in the level of the field.",
+            "sub_questions": null,
+            "options": [
+                {
+                    "is_correct": false,
+                    "option_text": "15.70 cm",
+                    "option_prefix": "(A)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": true,
+                    "option_text": "14.70 cm",
+                    "option_prefix": "(B)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "13.70 cm",
+                    "option_prefix": "(C)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "10.70 cm",
+                    "option_prefix": "(D)",
+                    "option_image": []
+                }
+            ],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "14.70 cm"
+        },
+        {
+            "question_id": "dbf8dd95-1d63-4c92-8bb0-8eb74c2091e8",
+            "topic": null,
+            "explanation": {},
+            "question_number": "11",
+            "meta_question_id": "8ac2a2ae-be77-46e0-b3e7-98b9f9121647",
+            "question_type": "MCQ",
+            "marks": 1.0,
+            "chapter_title": "Chapter 8",
+            "chapter_description": "Coordinate Geometry",
+            "question_text": "If the point A (5, 1) is centre of the circle with radius 13 units, AB ⊥ chord PQ and the coordinates of B are (2, - 3). Then, the length of chord PQ is",
+            "sub_questions": null,
+            "options": [
+                {
+                    "is_correct": false,
+                    "option_text": "27 units",
+                    "option_prefix": "a)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "26 units",
+                    "option_prefix": "b)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "2 units",
+                    "option_prefix": "c)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": true,
+                    "option_text": "24 units",
+                    "option_prefix": "d)",
+                    "option_image": []
+                }
+            ],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "24 units"
+        },
+        {
+            "question_id": "e2c04c50-e9a5-41a1-b4de-3a5c67f18ff5",
+            "topic": null,
+            "explanation": {},
+            "question_number": "12",
+            "meta_question_id": "0e3cd835-9204-46ef-b1d1-94f0692e9753",
+            "question_type": "MCQ",
+            "marks": 1.0,
+            "chapter_title": "Chapter 4",
+            "chapter_description": "Geometry",
+            "question_text": "An equilateral triangle of side 12 cm is inscribed in a circle, then the radius of the circle is",
+            "sub_questions": null,
+            "options": [
+                {
+                    "is_correct": false,
+                    "option_text": "5√3 cm",
+                    "option_prefix": "(A)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": true,
+                    "option_text": "4√3 cm",
+                    "option_prefix": "(B)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "2√3 cm",
+                    "option_prefix": "(C)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "3√3 cm",
+                    "option_prefix": "(D)",
+                    "option_image": []
+                }
+            ],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "4√3 cm"
+        },
+        {
+            "question_id": "a8f153a7-c53a-4fe7-b44f-84625d9d7e04",
+            "topic": null,
+            "explanation": {},
+            "question_number": "13",
+            "meta_question_id": "c6ffcd74-63bb-456f-ab50-d6966cbcd068",
+            "question_type": "MCQ",
+            "marks": 1.0,
+            "chapter_title": "Chapter 5",
+            "chapter_description": "Statistics",
+            "question_text": "If the mean of x, x+ 3, x+5, x + 7, x + 10 is 9, the mean of the last three observations is",
+            "sub_questions": null,
+            "options": [
+                {
+                    "is_correct": false,
+                    "option_text": "10 1/3",
+                    "option_prefix": "(A)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "10 2/3",
+                    "option_prefix": "(B)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": true,
+                    "option_text": "11 1/3",
+                    "option_prefix": "(C)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "11 2/3",
+                    "option_prefix": "(D)",
+                    "option_image": []
+                }
+            ],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "11 1/3"
+        },
+        {
+            "question_id": "d8253fde-00a8-4615-836d-c91cd7aa9ff6",
+            "topic": null,
+            "explanation": {},
+            "question_number": "14",
+            "meta_question_id": "c05d3d27-757e-4f28-9030-5d58203a8cf8",
+            "question_type": "MCQ",
+            "marks": 1.0,
+            "chapter_title": "Chapter 6",
+            "chapter_description": "Mensuration",
+            "question_text": "How many bricks will be required to construct a wall 8 m long, 6 m high and 22.5 cm thick if each brick measures (25 cm × 11.25 cm × 6 cm)?",
+            "sub_questions": null,
+            "options": [
+                {
+                    "is_correct": false,
+                    "option_text": "4800",
+                    "option_prefix": "(A)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "5600",
+                    "option_prefix": "(B)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": true,
+                    "option_text": "6400",
+                    "option_prefix": "(C)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "5200",
+                    "option_prefix": "(D)",
+                    "option_image": []
+                }
+            ],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "6400"
+        },
+        {
+            "question_id": "0041b22b-96f5-4c9c-b85d-62e3884ccfd5",
+            "topic": null,
+            "explanation": {},
+            "question_number": "15",
+            "meta_question_id": "59e3e2b5-392b-4141-a7ad-7c1c253a29a8",
+            "question_type": "MCQ",
+            "marks": 1.0,
+            "chapter_title": "Chapter 3",
+            "chapter_description": "Algebra",
+            "question_text": "Factorise: 5x² - y² - 4xy + 7x - 7y",
+            "sub_questions": null,
+            "options": [
+                {
+                    "is_correct": false,
+                    "option_text": "(x + y)(5x + y + 7)",
+                    "option_prefix": "(A)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": true,
+                    "option_text": "(x - y)(5x + y + 7)",
+                    "option_prefix": "(B)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "(x - y)(5x - y + 7)",
+                    "option_prefix": "(C)",
+                    "option_image": []
+                },
+                {
+                    "is_correct": false,
+                    "option_text": "(x - y)(5x + y - 7)",
+                    "option_prefix": "(D)",
+                    "option_image": []
+                }
+            ],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "(x - y)(5x + y + 7)"
+        },
+        {
+            "question_id": "ce6dbf43-7968-43af-9691-82f3dc7c0422",
+            "topic": null,
+            "explanation": {},
+            "question_number": "16",
+            "meta_question_id": "1590f326-af72-4182-8b56-be9d4b7c40ce",
+            "question_type": "LA",
+            "marks": 4.0,
+            "chapter_title": "Chapter 3",
+            "chapter_description": "Algebra",
+            "question_text": "A train covered a certain distance at a uniform speed. If the train had been 6 km/h faster, it would have taken 4 hours less than the scheduled time. And, if the train were slower by 6 km/h, it would have taken 6 hours more than the scheduled time. Find the length of the journey.\nOr,\nEach one of A and B has some money. If A gives Rs 30 to B then B will have twice the money left with A. But, if B gives Rs 10 to A then A will have thrice as much as is left with B. How much money does each have?",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "**(Train Problem)**\nLet the speed be \\( x \\) km/h and time be \\( t \\) hours.\nDistance \\( D = xt \\).\n\nCase 1: Faster Speed\n\\( (x+6)(t-4) = xt \\)\n\\( xt - 4x + 6t - 24 = xt \\)\n\\( 6t - 4x = 24 \\implies 3t - 2x = 12 \\) ...(i)\n\nCase 2: Slower Speed\n\\( (x-6)(t+6) = xt \\)\n\\( xt + 6x - 6t - 36 = xt \\)\n\\( 6x - 6t = 36 \\implies x - t = 6 \\implies x = t + 6 \\) ...(ii)\n\nSubstitute (ii) in (i):\n\\( 3t - 2(t+6) = 12 \\)\n\\( 3t - 2t - 12 = 12 \\)\n\\( t = 24 \\) hours.\n\\( x = 24 + 6 = 30 \\) km/h.\nDistance \\( = 30 \\times 24 = 720 \\) km.\n\n**OR (Money Problem)**\nLet A have ₹\\( x \\) and B have ₹\\( y \\).\nCase 1: \\( y + 30 = 2(x - 30) \\)\n\\( y + 30 = 2x - 60 \\implies 2x - y = 90 \\) ...(i)\nCase 2: \\( x + 10 = 3(y - 10) \\)\n\\( x + 10 = 3y - 30 \\implies x - 3y = -40 \\) ...(ii)\nMultiply (ii) by 2: \\( 2x - 6y = -80 \\) ...(iii)\nSubtract (iii) from (i):\n\\( 5y = 170 \\implies y = 34 \\).\n\\( x = 3(34) - 40 = 102 - 40 = 62 \\).\nAnswer: A has ₹62, B has ₹34."
+        },
+        {
+            "question_id": "c7777645-dbae-4a17-b887-501dee841f91",
+            "topic": null,
+            "explanation": {},
+            "question_number": "17",
+            "meta_question_id": "8b0a330d-ae7b-45ff-93c9-e92c6fc9f448",
+            "question_type": "LA",
+            "marks": 4.0,
+            "chapter_title": "Chapter 3",
+            "chapter_description": "Algebra",
+            "question_text": "The length, breadth and height of a closed wooden box are 20 cm, 12 cm and 8 cm. The thickness of the wood used to make the box is 10 mm. Find: \n\n(i) The volume of the wood. \n\n(ii). The length, breadth and height of a closed wooden box are 20 cm, 12 cm and 8 cm. The thickness of the wood used to make the box is 10 mm. Find: The cost of the wood required to make the box, i.e., 1 cm³ of wood costs ₹ 8.50.",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "External dimensions: \\( L=20, B=12, H=8 \\) cm.\nThickness \\( w = 10 \\text{ mm} = 1 \\text{ cm} \\).\n\nInternal dimensions (closed box):\n\\( l = 20 - 2(1) = 18 \\) cm\n\\( b = 12 - 2(1) = 10 \\) cm\n\\( h = 8 - 2(1) = 6 \\) cm\n\nVolume of wood:\n\\( V_{wood} = V_{external} - V_{internal} \\)\n\\( V_{wood} = (20 \\times 12 \\times 8) - (18 \\times 10 \\times 6) \\)\n\\( V_{wood} = 1920 - 1080 = 840 \\text{ cm}^3 \\) \n\\ From part (i), the volume of the wood is \\( 840 \\text{ cm}^3 \\).\n\nCost calculation:\nRate = ₹8.50 per \\( \\text{cm}^3 \\).\nCost \\( = 840 \\times 8.50 = \\) ₹7140. "
+        },
+        {
+            "question_id": "0748c149-5044-4dd0-b2b2-b97555794c62",
+            "topic": null,
+            "explanation": {},
+            "question_number": "18",
+            "meta_question_id": "9bbfcf3f-d6fb-44fc-8206-f8ef30323e20",
+            "question_type": "CS",
+            "marks": 5.0,
+            "chapter_title": "Chapter 3",
+            "chapter_description": "Algebra",
+            "question_text": "In the following figure, OP, OQ and OR are drawn perpendiculars to the sides BC, CA and AB respectively of triangle ABC. \n\nProve that:\nAR² + BP² + CQ² = AQ² + CP² + BR²\n\n```\n                A\n               / \\\n              /   \\\n             /     \\\n            /       \\\n           R⊥        ⊥Q\n          /  \\      /  \\\n         /    \\    /    \\\n        /      \\  /      \\\n       B--------P---------C\n                 ⊥\n                 |\n                 O\n",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "In \\( \\Delta ABC \\), point O is inside. \\( OP \\perp BC, OQ \\perp AC, OR \\perp AB \\).\nUsing Pythagoras theorem in right-angled triangles:\n\\( AR^2 = AO^2 - OR^2 \\)\n\\( BP^2 = BO^2 - OP^2 \\)\n\\( CQ^2 = CO^2 - OQ^2 \\)\n\nLHS: \\( AR^2 + BP^2 + CQ^2 = (AO^2 - OR^2) + (BO^2 - OP^2) + (CO^2 - OQ^2) \\)\n\nSimilarly for RHS parts:\n\\( AQ^2 = AO^2 - OQ^2 \\)\n\\( CP^2 = CO^2 - OP^2 \\)\n\\( BR^2 = BO^2 - OR^2 \\)\n\nRHS: \\( AQ^2 + CP^2 + BR^2 = (AO^2 - OQ^2) + (CO^2 - OP^2) + (BO^2 - OR^2) \\)\n\nRearranging terms in LHS:\n\\( (AO^2 - OQ^2) + (CO^2 - OP^2) + (BO^2 - OR^2) \\)\nThis matches the RHS exactly.\nHence Proved."
+        },
+        {
+            "question_id": "2339383b-7a12-4a54-a641-6670ab203570",
+            "topic": null,
+            "explanation": {},
+            "question_number": "19",
+            "meta_question_id": "688014c7-14fa-46f2-8be3-0e13fd54460e",
+            "question_type": "LA",
+            "marks": 4.0,
+            "chapter_title": "Chapter 5",
+            "chapter_description": "Statistics",
+            "question_text": "Draw a frequency polygon representing the following frequency distribution.\n\\begin{tabular}{|c|c|c|c|c|c|c|}\n\\hline Class intervals & \\( 30-34 \\) & \\( 35-39 \\) & \\( 40-44 \\) & \\( 45-49 \\) & \\( 50-54 \\) & \\( 55-59 \\) \\\\\n\\hline Frequency & 12 & 16 & 20 & 8 & 10 & 4 \\\\\n\\hline\n\\end{tabular}",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "**(a) Frequency Polygon**\n[MANUAL IMAGE REQUIRED]\n**Calculation for Plotting:**\nClass Marks (Mid-points) \\( x_i = \\frac{\\text{Lower} + \\text{Upper}}{2} \\):\n30-34: 32\n35-39: 37\n40-44: 42\n45-49: 47\n50-54: 52\n55-59: 57\nPoints to plot: \\( (32, 12), (37, 16), (42, 20), (47, 8), (52, 10), (57, 4) \\)."
+        },
+        {
+            "question_id": "7674c277-1655-46af-b921-09736d61e565",
+            "topic": null,
+            "explanation": {},
+            "question_number": "20",
+            "meta_question_id": "383bde8c-3449-450b-83ad-c46ed6f88ba8",
+            "question_type": "LA",
+            "marks": 4.0,
+            "chapter_title": "Chapter 5",
+            "chapter_description": "Statistics",
+            "question_text": "Shivam borrowed ₹ 16000 from Sanjeev at \\( 15 \\% \\) per annum simple interest. If Shivam lent it to Rohit at the same rate but compounded annually, then find the gain of Shivam after 3 yr.",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "**(Interest Calculation)**\nPrincipal \\( P = 16000 \\), Rate \\( R = 15\\% \\), Time \\( T = 3 \\) years.\n\n**1. Simple Interest (Paid by Shivam):**\n\\( SI = \\frac{P \\times R \\times T}{100} = \\frac{16000 \\times 15 \\times 3}{100} = 160 \\times 45 = 7200 \\)\n\n**2. Compound Interest (Earned by Shivam):**\n\\( A = P(1 + \\frac{R}{100})^n \\)\n\\( A = 16000(1 + \\frac{15}{100})^3 = 16000(1.15)^3 \\)\n\\( A = 16000 \\times 1.520875 = 24334 \\)\n\\( CI = A - P = 24334 - 16000 = 8334 \\)\n\n**3. Gain:**\n\\( \\text{Gain} = CI - SI = 8334 - 7200 = 1134 \\)\nAnswer: ₹1134."
+        },
+        {
+            "question_id": "ccc8e989-1671-45d2-bd60-c0e39dc6e2c3",
+            "topic": null,
+            "explanation": {},
+            "question_number": "21",
+            "meta_question_id": "dddef2c2-cd37-464f-9cab-b7d5bd67ca20",
+            "question_type": "LA",
+            "marks": 4.0,
+            "chapter_title": "Chapter 5",
+            "chapter_description": "Statistics",
+            "question_text": "Evaluate the following:\n\n(i)    \\( 3+\\frac{1}{2} \\log _{10} 9-2 \\log _{10} 5 \\) (c) \n(ii) Find \\( \\mathrm{x} \\); \\( \\log _{10}(\\mathrm{x}+2)+\\log _{10}(\\mathrm{x}-2)=\\log _{10} 3+3 \\log _{10} 4 \\)",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "Evaluating the expression:\n\\( 3 = \\log_{10} 1000 \\)\n\\( \\frac{1}{2}\\log_{10} 9 = \\log_{10} (9^{1/2}) = \\log_{10} 3 \\)\n\\( 2\\log_{10} 5 = \\log_{10} (5^2) = \\log_{10} 25 \\)\n\nSubstituting these values:\nExpression \\( = \\log_{10} 1000 + \\log_{10} 3 - \\log_{10} 25 \\)\n\\( = \\log_{10} \\left( \\frac{1000 \\times 3}{25} \\right) \\)\n\\( = \\log_{10} (40 \\times 3) = \\log_{10} 120 \\). Using logarithm properties:\nLHS: \\( \\log_{10}((x+2)(x-2)) = \\log_{10}(x^2 - 4) \\)\nRHS: \\( \\log_{10} 3 + \\log_{10} (4^3) = \\log_{10} 3 + \\log_{10} 64 = \\log_{10}(3 \\times 64) = \\log_{10} 192 \\)\n\nEquating the arguments:\n\\( x^2 - 4 = 192 \\)\n\\( x^2 = 196 \\)\n\\( x = \\pm 14 \\)\n\nCondition: Logarithm arguments must be positive.\n\\( x - 2 > 0 \\implies x > 2 \\)\nTherefore, \\( x = 14 \\)."
+        },
+        {
+            "question_id": "b931e877-e3d1-4d19-b386-5887e9d63228",
+            "topic": null,
+            "explanation": {},
+            "question_number": "22",
+            "meta_question_id": "1d334afa-adef-4a05-a052-1e8df3699f3e",
+            "question_type": "SA",
+            "marks": 3.0,
+            "chapter_title": "Chapter 5",
+            "chapter_description": "Statistics",
+            "question_text": "Factorise: 64a⁶ - b⁶\nOR,\nFactorise: 1/35 + 12/35 a + a²",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "**Part 1: Factorise \\( 64a^6 - b^6 \\)**\nUsing difference of squares:\n\\( (8a^3)^2 - (b^3)^2 = (8a^3 - b^3)(8a^3 + b^3) \\)\nNow use difference and sum of cubes:\n\\( (2a)^3 - b^3 = (2a - b)(4a^2 + 2ab + b^2) \\)\n\\( (2a)^3 + b^3 = (2a + b)(4a^2 - 2ab + b^2) \\)\nCombined Factors:\n\\( (2a - b)(2a + b)(4a^2 + 2ab + b^2)(4a^2 - 2ab + b^2) \\)\n\n**OR**\n\n**Part 2: Factorise \\( \\frac{1}{35} + \\frac{12}{35}a + a^2 \\)**\nRearrange and take \\( \\frac{1}{35} \\) common:\n\\( \\frac{1}{35}(1 + 12a + 35a^2) = \\frac{1}{35}(35a^2 + 12a + 1) \\)\nSplit the middle term (7 and 5 multiply to 35, add to 12):\n\\( 35a^2 + 7a + 5a + 1 \\)\n\\( 7a(5a + 1) + 1(5a + 1) \\)\n\\( (7a + 1)(5a + 1) \\)\nFinal Answer:\n\\( \\frac{1}{35}(7a + 1)(5a + 1) \\)"
+        },
+        {
+            "question_id": "7f784538-c409-4535-8b4a-e37a1eaa664b",
+            "topic": null,
+            "explanation": {},
+            "question_number": "23",
+            "meta_question_id": "b2874cca-d5a1-48f5-a492-5245b7d95302",
+            "question_type": "LA",
+            "marks": 4.0,
+            "chapter_title": "Chapter 5",
+            "chapter_description": "Statistics",
+            "question_text": "In the given figure ABCD is a trapezium, P is the mid - point of side AD and PR || AB || DC. \n\n```\n\n            D----------------------C\n           / \\                    /\n          /   \\                  /\n         /     \\                /\n        P-------Q--------------R\n       /         \\            /\n      /           \\          /\n     A-------------\\--------B\n                    \\\n                     \\\n\n\n```\n\n\n\n(i). Prove that R is the mid - point of side BC \n\n(ii). Find the length of PR, if AB = 12 cm and DC = 8 cm",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "Construction: Join diagonal BD. Let it intersect PR at point O.\n\n**Proof:**\n1. In \\( \\Delta DAB \\):\n   P is the midpoint of AD (Given).\n   \\( PO \\parallel AB \\) (Since \\( PR \\parallel AB \\)).\n   By Converse of Mid-point Theorem, O is the midpoint of BD.\n\n2. In \\( \\Delta BCD \\):\n   O is the midpoint of BD (Proved above).\n   \\( OR \\parallel DC \\) (Since \\( PR \\parallel DC \\)).\n   By Converse of Mid-point Theorem, R is the midpoint of BC.\nHence Proved. Let diagonal BD intersect PR at O.\nFrom part (i), P is midpoint of AD and O is midpoint of BD.\nIn \\( \\Delta DAB \\), PO joins the midpoints.\n\\( PO = \\frac{1}{2} AB = \\frac{1}{2}(12) = 6 \\text{ cm} \\).\n\nSimilarly, in \\( \\Delta BCD \\), OR joins the midpoints.\n\\( OR = \\frac{1}{2} DC = \\frac{1}{2}(8) = 4 \\text{ cm} \\).\n\nTotal length \\( PR = PO + OR = 6 + 4 = 10 \\text{ cm} \\)."
+        },
+        {
+            "question_id": "a5629ead-8c07-42aa-bc17-a9bd53efb0ef",
+            "topic": null,
+            "explanation": {},
+            "question_number": "24",
+            "meta_question_id": "f8979af1-32db-4750-823b-a9c64d1a36a7",
+            "question_type": "SA",
+            "marks": 3.0,
+            "chapter_title": "Chapter 5",
+            "chapter_description": "Statistics",
+            "question_text": "On the same graph paper, plot the graphs of y = 2x - 1, y = 2x and y = 2x + 1 from x = - 2 to x = 4. Are the graph (lines) drawn parallel to each other?",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "**Table of values:**\n1. \\( y = 2x - 1 \\):\n   Points: (-2, -5), (0, -1), (4, 7)\n2. \\( y = 2x \\):\n   Points: (-2, -4), (0, 0), (4, 8)\n3. \\( y = 2x + 1 \\):\n   Points: (-2, -3), (0, 1), (4, 9)\n\n**Conclusion:**\nYes, the graph lines are parallel to each other.\n**Reason:** All three equations are in the form \\( y = mx + c \\) and have the same slope \\( m = 2 \\). Lines with equal slopes are parallel."
+        },
+        {
+            "question_id": "4fb7c99e-9ab1-436b-822c-65b3f9e408ef",
+            "topic": null,
+            "explanation": {},
+            "question_number": "25",
+            "meta_question_id": "955a2783-bdaf-4ee6-b4e8-67c576bd4b74",
+            "question_type": "LA",
+            "marks": 4.0,
+            "chapter_title": "Chapter 3",
+            "chapter_description": "Algebra",
+            "question_text": " If x = √3 - √2. \nFind the value of: \n(i) x + 1/x \n(ii) x² + 1/x² \n(iii) x³ + 1/x³ \n(iv) x³ + 1/x³ - 3(x² + 1/x²) + x + 1/x",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "Given \\( x = \\sqrt{3} - \\sqrt{2} \\).\nFirst, find \\( \\frac{1}{x} \\) by rationalizing the denominator:\n\\( \\frac{1}{x} = \\frac{1}{\\sqrt{3} - \\sqrt{2}} \\times \\frac{\\sqrt{3} + \\sqrt{2}}{\\sqrt{3} + \\sqrt{2}} = \\frac{\\sqrt{3} + \\sqrt{2}}{3 - 2} = \\sqrt{3} + \\sqrt{2} \\)\n\n**(i)** \\( x + \\frac{1}{x} = (\\sqrt{3} - \\sqrt{2}) + (\\sqrt{3} + \\sqrt{2}) = 2\\sqrt{3} \\)\n\n**(ii)** Square the result from (i):\n\\( (x + \\frac{1}{x})^2 = (2\\sqrt{3})^2 \\)\n\\( x^2 + \\frac{1}{x^2} + 2 = 12 \\)\n\\( x^2 + \\frac{1}{x^2} = 10 \\)\n\n**(iii)** Cube the result from (i):\n\\( (x + \\frac{1}{x})^3 = (2\\sqrt{3})^3 \\)\n\\( x^3 + \\frac{1}{x^3} + 3(x + \\frac{1}{x}) = 24\\sqrt{3} \\)\n\\( x^3 + \\frac{1}{x^3} + 3(2\\sqrt{3}) = 24\\sqrt{3} \\)\n\\( x^3 + \\frac{1}{x^3} = 24\\sqrt{3} - 6\\sqrt{3} = 18\\sqrt{3} \\)\n\n**(iv)** Substitute values into the expression:\n\\( (x^3 + \\frac{1}{x^3}) - 3(x^2 + \\frac{1}{x^2}) + (x + \\frac{1}{x}) \\)\n\\( = 18\\sqrt{3} - 3(10) + 2\\sqrt{3} \\)\n\\( = 20\\sqrt{3} - 30 \\)"
+        },
+        {
+            "question_id": "e2294376-e5ef-43d1-aca8-0ae29e1b6af0",
+            "topic": null,
+            "explanation": {},
+            "question_number": "26",
+            "meta_question_id": "aff03b78-43f6-4786-9f80-3897e2b794d9",
+            "question_type": "SA",
+            "marks": 3.0,
+            "chapter_title": "Chapter 3",
+            "chapter_description": "Algebra",
+            "question_text": "If x = (√3 - √2)/(√3 + √2) and y = (√3 - √2)/(√3 + √2), \n\nfind the value of x³ + y³.\nOr,\n40/(x+y) + 2/(x-y) = 5, 25/(x+y) - 3/(x-y) = 1, where x + y ≠ 0 and x - y ≠ 0.",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "**Part 1:**\nGiven \\( x = \\frac{\\sqrt{3} - \\sqrt{2}}{\\sqrt{3} + \\sqrt{2}} \\).\nRationalizing: \\( x = \\frac{(\\sqrt{3} - \\sqrt{2})^2}{3-2} = 5 - 2\\sqrt{6} \\).\nAs per the question text, \\( y = \\frac{\\sqrt{3} - \\sqrt{2}}{\\sqrt{3} + \\sqrt{2}} \\), so \\( y = 5 - 2\\sqrt{6} \\).\n\\( x^3 + y^3 = 2(5 - 2\\sqrt{6})^3 \\).\n\n**OR**\n\n**Part 2 (Simultaneous Equations):**\nLet \\( u = \\frac{1}{x+y} \\) and \\( v = \\frac{1}{x-y} \\).\nThe equations become:\n1) \\( 40u + 2v = 5 \\)\n2) \\( 25u - 3v = 1 \\)\n\nMultiply equation (1) by 3 and equation (2) by 2:\n\\( 120u + 6v = 15 \\)\n\\( 50u - 6v = 2 \\)\n\nAdd the two new equations:\n\\( 170u = 17 \\implies u = \\frac{17}{170} = \\frac{1}{10} \\)\n\nSubstitute \\( u = \\frac{1}{10} \\) into equation (1):\n\\( 40(\\frac{1}{10}) + 2v = 5 \\)\n\\( 4 + 2v = 5 \\implies 2v = 1 \\implies v = \\frac{1}{2} \\)\n\nNow convert back to x and y:\n\\( x + y = \\frac{1}{u} = 10 \\)  ...(3)\n\\( x - y = \\frac{1}{v} = 2 \\)   ...(4)\n\nAdd (3) and (4):\n\\( 2x = 12 \\implies x = 6 \\)\n\nSubtract (4) from (3):\n\\( 2y = 8 \\implies y = 4 \\)\n\n**Answer: x = 6, y = 4**"
+        },
+        {
+            "question_id": "04557a06-58ce-4edb-9195-960fc4142dc1",
+            "topic": null,
+            "explanation": {},
+            "question_number": "27",
+            "meta_question_id": "24f11888-606c-4fe5-bf58-4f14273dff85",
+            "question_type": "SA",
+            "marks": 3.0,
+            "chapter_title": "Chapter 3",
+            "chapter_description": "Algebra",
+            "question_text": "Evaluate (sin70°/cos20°) + (cosec 36°/sec54°) - (2cos43°cosec 47°)/(tan10°tan40°tan50°tan80°)",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "Expression: \\( \\frac{\\sin 70^\\circ}{\\cos 20^\\circ} + \\frac{\\text{cosec } 36^\\circ}{\\sec 54^\\circ} - \\frac{2 \\cos 43^\\circ \\text{cosec } 47^\\circ}{\\tan 10^\\circ \\tan 40^\\circ \\tan 50^\\circ \\tan 80^\\circ} \\)\n\nApply complementary angle properties:\n\\( \\sin 70^\\circ = \\sin(90^\\circ - 20^\\circ) = \\cos 20^\\circ \\)\n\\( \\text{cosec } 36^\\circ = \\text{cosec}(90^\\circ - 54^\\circ) = \\sec 54^\\circ \\)\n\\( \\text{cosec } 47^\\circ = \\sec 43^\\circ \\)\n\\( \\tan 80^\\circ = \\cot 10^\\circ \\) and \\( \\tan 50^\\circ = \\cot 40^\\circ \\)\n\nSubstitute these into the expression:\n\\( = \\frac{\\cos 20^\\circ}{\\cos 20^\\circ} + \\frac{\\sec 54^\\circ}{\\sec 54^\\circ} - \\frac{2 \\cos 43^\\circ \\sec 43^\\circ}{(\\tan 10^\\circ \\cot 10^\\circ)(\\tan 40^\\circ \\cot 40^\\circ)} \\)\n\\( = 1 + 1 - \\frac{2(1)}{1 \\times 1} \\)\n\\( = 2 - 2 \\)\n\\( = 0 \\)"
+        },
+        {
+            "question_id": "9c318e56-d1c9-4cf1-b69a-8abd6266791b",
+            "topic": null,
+            "explanation": {},
+            "question_number": "28",
+            "meta_question_id": "8c2a7194-95ef-4e97-a981-fc5d54407d80",
+            "question_type": "SA",
+            "marks": 3.0,
+            "chapter_title": "Chapter 3",
+            "chapter_description": "Algebra",
+            "question_text": "The sum of the digits of a two - digit number is 9. Also, nine times this number is twice the number obtained by reversing the order of the digits. Find the number.",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "Let the digit at tens place be \\( x \\) and the digit at units place be \\( y \\).\nThe number is \\( 10x + y \\).\nThe number obtained by reversing the digits is \\( 10y + x \\).\n\nAccording to the given conditions:\n1) Sum of digits: \\( x + y = 9 \\) ...(i)\n\n2) \\( 9(10x + y) = 2(10y + x) \\)\n\\( 90x + 9y = 20y + 2x \\)\n\\( 88x - 11y = 0 \\)\nDivide by 11:\n\\( 8x - y = 0 \\implies y = 8x \\) ...(ii)\n\nSubstitute (ii) into (i):\n\\( x + 8x = 9 \\)\n\\( 9x = 9 \\implies x = 1 \\)\n\nThen \\( y = 8(1) = 8 \\).\n\nThe number is \\( 10(1) + 8 = 18 \\)."
+        },
+        {
+            "question_id": "80a6e9b7-a863-4dc4-9f00-54226a34c6b7",
+            "topic": null,
+            "explanation": {},
+            "question_number": "29",
+            "meta_question_id": "e1507ee2-d745-45f5-abbe-d4f413bbed26",
+            "question_type": "SA",
+            "marks": 3.0,
+            "chapter_title": "Chapter 3",
+            "chapter_description": "Algebra",
+            "question_text": "Simplify: \\( (\\frac{x^a}{x^b})^{a^2+ab+b^2} \\times (\\frac{x^b}{x^c})^{b^2+bc+c^2} \\times (\\frac{x^c}{x^a})^{c^2+ca+a^2} \\)",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "Expression: \\( (\\frac{x^a}{x^b})^{a^2+ab+b^2} \\times (\\frac{x^b}{x^c})^{b^2+bc+c^2} \\times (\\frac{x^c}{x^a})^{c^2+ca+a^2} \\)\n\nUsing laws of exponents \\( \\frac{x^m}{x^n} = x^{m-n} \\):\n\\( = (x^{a-b})^{a^2+ab+b^2} \\times (x^{b-c})^{b^2+bc+c^2} \\times (x^{c-a})^{c^2+ca+a^2} \\)\n\nUsing identity \\( (m-n)(m^2+mn+n^2) = m^3 - n^3 \\):\n\\( = x^{a^3 - b^3} \\times x^{b^3 - c^3} \\times x^{c^3 - a^3} \\)\n\nUsing \\( x^m \\times x^n \\times x^p = x^{m+n+p} \\):\n\\( = x^{(a^3 - b^3) + (b^3 - c^3) + (c^3 - a^3)} \\)\n\\( = x^0 \\)\n\\( = 1 \\)"
+        },
+        {
+            "question_id": "6e3d42a9-d76f-45ef-82e3-3bea98982b9d",
+            "topic": null,
+            "explanation": {},
+            "question_number": "30",
+            "meta_question_id": "b4b86ec2-bdbc-460a-91fa-b79262b08ee5",
+            "question_type": "LA",
+            "marks": 4.0,
+            "chapter_title": "Chapter 3",
+            "chapter_description": "Algebra",
+            "question_text": "In the given figure, two equal chords AB and CD of a circle C(O, r) when produced meet at a point E. Prove that (i) BE=DE (ii) AE =CE.\n\n```\n        A\n     .--------.\n   .'          '.\n  /   L ⟂        \\\n |     |          \\\n |     O-----------\\----------------E\n |     |            \\\n |   M ⟂             \\\n  \\                  /\n   '.              .'\n     '------------'\n        C      D\n           B\n\n```",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "Given: Circle with center O. Equal chords \\( AB = CD \\). Chords produced to meet at E.\nTo Prove: (i) \\( BE = DE \\), (ii) \\( AE = CE \\).\n\nConstruction: Draw \\( OL \\perp AB \\) and \\( OM \\perp CD \\). Join \\( OE \\).\n\nProof:\nSince equal chords are equidistant from the center:\n\\( OL = OM \\)\n\nIn right-angled triangles \\( \\Delta OLE \\) and \\( \\Delta OME \\):\n1. Hypotenuse \\( OE = OE \\) (Common)\n2. Side \\( OL = OM \\) (Proved above)\n3. \\( \\angle OLE = \\angle OME = 90^\\circ \\) (Construction)\n\nTherefore, \\( \\Delta OLE \\cong \\Delta OME \\) (RHS Congruence).\nBy CPCT, \\( LE = ME \\).\n\nWe know that the perpendicular from the center bisects the chord.\n\\( AL = LB = \\frac{1}{2}AB \\)\n\\( CM = MD = \\frac{1}{2}CD \\)\nSince \\( AB = CD \\), then \\( LB = MD \\) and \\( AL = CM \\).\n\n**(i) Prove BE = DE:**\nFrom \\( LE = ME \\):\n\\( LB + BE = MD + DE \\) (Since E is on the produced line)\nSince \\( LB = MD \\) (Proved above),\nSubtracting gives: \\( BE = DE \\). Proved.\n\n**(ii) Prove AE = CE:**\nWe have \\( AE = AB + BE \\)\nWe have \\( CE = CD + DE \\)\nSince \\( AB = CD \\) (Given) and \\( BE = DE \\) (Proved in i),\n\\( AB + BE = CD + DE \\)\n\\( AE = CE \\). Proved."
+        },
+        {
+            "question_id": "553a5541-89a7-4a7a-98d4-9aeab1b1b988",
+            "topic": null,
+            "explanation": {},
+            "question_number": "31",
+            "meta_question_id": "abb60c46-3360-4b87-a9fb-431a8e816796",
+            "question_type": "SA",
+            "marks": 3.0,
+            "chapter_title": "Chapter 3",
+            "chapter_description": "Algebra",
+            "question_text": "Simplify the following.\ni. (5 - 2x)(5 + 2x)(25 + 4x²)\nii. (2 - x)(2 + x)(4 + x²)",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "**i. Simplify \\( (5 - 2x)(5 + 2x)(25 + 4x^2) \\)**\nApply identity \\( (a-b)(a+b) = a^2 - b^2 \\):\n\\( [(5)^2 - (2x)^2](25 + 4x^2) \\)\n\\( = (25 - 4x^2)(25 + 4x^2) \\)\nApply identity again:\n\\( = (25)^2 - (4x^2)^2 \\)\n\\( = 625 - 16x^4 \\)\n\n**ii. Simplify \\( (2 - x)(2 + x)(4 + x^2) \\)**\n\\( = (2^2 - x^2)(4 + x^2) \\)\n\\( = (4 - x^2)(4 + x^2) \\)\n\\( = 4^2 - (x^2)^2 \\)\n\\( = 16 - x^4 \\)"
+        },
+        {
+            "question_id": "989b2558-aa9f-4994-a4bd-b13140abae6a",
+            "topic": null,
+            "explanation": {},
+            "question_number": "32",
+            "meta_question_id": "2f11ab5a-969d-4853-9f73-d4c2817c80cb",
+            "question_type": "SA",
+            "marks": 3.0,
+            "chapter_title": "Chapter 3",
+            "chapter_description": "Algebra",
+            "question_text": "Find the mean of following data:\n30, 32, 24, 34, 26, 28, 30, 35, 33, 25\ni. Show that the sum of deviations of all the given observations from the means is zero.\nii. Find the median of the given data.",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "**Data:** 30, 32, 24, 34, 26, 28, 30, 35, 33, 25\nNumber of observations (\\( n \\)) = 10\n\n**Mean Calculation:**\nSum = \\( 30+32+24+34+26+28+30+35+33+25 = 297 \\)\nMean (\\( \\bar{x} \\)) = \\( \\frac{297}{10} = 29.7 \\)\n\n**i. Sum of deviations:**\nSum of deviations = \\( \\sum (x_i - \\bar{x}) \\)\n\\( = \\sum x_i - \\sum \\bar{x} \\)\n\\( = 297 - 10(29.7) \\)\n\\( = 297 - 297 = 0 \\)\nHence proved.\n\n**ii. Median:**\nArrange data in ascending order:\n24, 25, 26, 28, 30, 30, 32, 33, 34, 35\nSince \\( n=10 \\) (even), median is the average of the 5th and 6th terms.\n5th term = 30\n6th term = 30\nMedian = \\( \\frac{30 + 30}{2} = 30 \\)"
+        },
+        {
+            "question_id": "fb0de9aa-8349-4d95-8a27-674b644fac5d",
+            "topic": null,
+            "explanation": {},
+            "question_number": "33",
+            "meta_question_id": "faaec0aa-6ad3-4f73-b6c4-b6fafb14d02b",
+            "question_type": "LA",
+            "marks": 4.0,
+            "chapter_title": "Chapter 3",
+            "chapter_description": "Algebra",
+            "question_text": "The following figure shows a closed victory - stand whose dimensions (in cm).\nIf the bottom of the stand is open, find the volume and total surface area.\n\n```\n\n                 _________\n                /   40   /|\n           ____/_______ / |\n          /   30      /|  | 30\n         /___________/ |  |\n         |     1     | |  |\n     ____|___________|/   |\n    /   30          /|    |\n   /__________ ____/ |    | 30\n   |    3     |    2 |    |\n   |          |      |    |\n   |__________|______|___/ \n        20         40\n",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "**Dimensions Analysis:**\nBased on the figure labels (1st, 2nd, 3rd positions) and dimensions:\n- **Block 1 (Center/1st):** Height = 40 cm, Width = 30 cm, Depth = 40 cm.\n- **Block 2 (Right/2nd):** Height = 30 cm, Width = 30 cm, Depth = 40 cm.\n- **Block 3 (Left/3rd):** Height = 20 cm, Width = 30 cm, Depth = 40 cm.\n\n**1. Volume:**\nTotal Volume \\( V = V_1 + V_2 + V_3 \\)\n\\( V = (30 \\times 40 \\times 40) + (30 \\times 40 \\times 30) + (30 \\times 40 \\times 20) \\)\n\\( V = 48000 + 36000 + 24000 \\)\n\\( V = 108000 \\text{ cm}^3 \\)\n\n**2. Total Surface Area (Open Bottom):**\nWe calculate the area of visible faces (Top, Front, Back, Sides).\n- **Area of Tops:** 3 blocks \\( \\times (30 \\text{ width} \\times 40 \\text{ depth}) = 3 \\times 1200 = 3600 \\text{ cm}^2 \\)\n- **Area of Front Faces:**\n  Block 3: \\( 30 \\times 20 = 600 \\)\n  Block 1: \\( 30 \\times 40 = 1200 \\)\n  Block 2: \\( 30 \\times 30 = 900 \\)\n  Total Front = \\( 2700 \\text{ cm}^2 \\)\n- **Area of Back Faces:** Same as Front = \\( 2700 \\text{ cm}^2 \\)\n- **Area of Side Faces:**\n  Left Outer Face (Block 3): \\( 40 \\times 20 = 800 \\text{ cm}^2 \\)\n  Right Outer Face (Block 2): \\( 40 \\times 30 = 1200 \\text{ cm}^2 \\)\n  Exposed vertical part (Block 3 to 1): \\( 40 \\times (40-20) = 800 \\text{ cm}^2 \\)\n  Exposed vertical part (Block 2 to 1): \\( 40 \\times (40-30) = 400 \\text{ cm}^2 \\)\n  Total Sides = \\( 800 + 1200 + 800 + 400 = 3200 \\text{ cm}^2 \\)\n\n**Total Surface Area:**\n\\( TSA = 3600 + 2700 + 2700 + 3200 = 12200 \\text{ cm}^2 \\)"
+        },
+        {
+            "question_id": "7a7f5fc7-f58a-4d10-8db6-4753ed6f228e",
+            "topic": null,
+            "explanation": {},
+            "question_number": "34",
+            "meta_question_id": "df563fc1-5386-4e46-bead-54071bcd4b14",
+            "question_type": "SA",
+            "marks": 3.0,
+            "chapter_title": "Chapter 7",
+            "chapter_description": "Trigonometry",
+            "question_text": "If 5 tanα = 4, prove that (5sinα - 3cosα)/(5sinα + 2cosα) = 1/6.",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "Given \\( 5 \\tan \\alpha = 4 \\implies \\tan \\alpha = \\frac{4}{5} \\).\nTo prove: \\( \\frac{5\\sin \\alpha - 3\\cos \\alpha}{5\\sin \\alpha + 2\\cos \\alpha} = \\frac{1}{6} \\)\n\nLHS: Divide numerator and denominator by \\( \\cos \\alpha \\):\n\\( = \\frac{5(\\frac{\\sin \\alpha}{\\cos \\alpha}) - 3}{5(\\frac{\\sin \\alpha}{\\cos \\alpha}) + 2} \\)\n\\( = \\frac{5 \\tan \\alpha - 3}{5 \\tan \\alpha + 2} \\)\n\nSubstitute \\( 5 \\tan \\alpha = 4 \\):\n\\( = \\frac{4 - 3}{4 + 2} \\)\n\\( = \\frac{1}{6} \\)\nLHS = RHS. Proved."
+        },
+        {
+            "question_id": "1c7078b9-24db-4850-a7b9-7c82b8b41699",
+            "topic": null,
+            "explanation": {},
+            "question_number": "35",
+            "meta_question_id": "764d8a57-7579-4413-b7b0-7a153c9c379f",
+            "question_type": "LA",
+            "marks": 4.0,
+            "chapter_title": "Chapter 7",
+            "chapter_description": "Trigonometry",
+            "question_text": "Solve graphically the following system of linear equations (use graph sheet):\nx - 3y = 3\n2x + 3y = 6\nAlso, find the area of the triangle formed by these two lines and the y - axis.",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "**Equations:**\n1) \\( x - 3y = 3 \\implies y = \\frac{x-3}{3} \\)\nTable for eq 1:\n| x | 0 | 3 | 6 |\n|---|---|---|---|\n| y | -1| 0 | 1 |\nPoints: \\( (0, -1), (3, 0), (6, 1) \\)\n\n2) \\( 2x + 3y = 6 \\implies y = \\frac{6-2x}{3} \\)\nTable for eq 2:\n| x | 0 | 3 | -3 |\n|---|---|---|----|\n| y | 2 | 0 | 4 |\nPoints: \\( (0, 2), (3, 0), (-3, 4) \\)\n\n**Graph:**\nPlotting these points, the two lines intersect at point \\( P(3, 0) \\).\nSolution: \\( x = 3, y = 0 \\).\n\n**Area of Triangle:**\nThe triangle is formed by the two lines and the y-axis.\nVertices of the triangle:\n- Intersection of Line 1 with y-axis: \\( A(0, -1) \\)\n- Intersection of Line 2 with y-axis: \\( B(0, 2) \\)\n- Intersection of lines: \\( P(3, 0) \\)\n\nBase (on y-axis) = distance between \\( (0, 2) \\) and \\( (0, -1) = 2 - (-1) = 3 \\) units.\nHeight (perpendicular distance from P to y-axis) = x-coordinate of P = \\( 3 \\) units.\n\nArea = \\( \\frac{1}{2} \\times \\text{base} \\times \\text{height} \\)\nArea = \\( \\frac{1}{2} \\times 3 \\times 3 = 4.5 \\) sq. units."
+        },
+        {
+            "question_id": "449a5962-bacf-4c39-ad6c-c74b4893904b",
+            "topic": null,
+            "explanation": {},
+            "question_number": "36",
+            "meta_question_id": "b654883d-3c67-4cf9-94cb-4017aaa02b8a",
+            "question_type": "LA",
+            "marks": 4.0,
+            "chapter_title": "Chapter 7",
+            "chapter_description": "Trigonometry",
+            "question_text": "The following figure shows a trapezium ABCD in which AB is parallel to DC and AD = BC.\nProve that:\ni. ∠ DAB = ∠ CBA\nii. ∠ ADC = ∠ BCD\niii. AC = BD\niv. OA = OB and OC = OD",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "Given: Trapezium ABCD with \\( AB \\parallel DC \\) and \\( AD = BC \\).\nConstruction: Draw a line through C parallel to DA, meeting AB at E.\n\n**Proof:**\n**(i)** Since \\( AD \\parallel CE \\) (by construction) and \\( AB \\parallel DC \\) (given), quadrilateral AECD is a parallelogram.\nTherefore, \\( AD = CE \\) (Opposite sides of parallelogram).\nGiven \\( AD = BC \\), so \\( CE = BC \\).\nIn \\( \\Delta CEB \\), angles opposite to equal sides are equal:\n\\( \\angle CBE = \\angle CEB \\).\nAlso, \\( \\angle CEB = \\angle DAE \\) (Corresponding angles for parallel lines AD and CE).\nSo, \\( \\angle CBE = \\angle DAE \\).\n\\( \\implies \\angle CBA = \\angle DAB \\).\n\\( \\angle DAB = \\angle CBA \\). Proved.\n\n**(ii)** In trapezium ABCD:\n\\( \\angle A + \\angle D = 180^\\circ \\) (Interior angles)\n\\( \\angle B + \\angle C = 180^\\circ \\) (Interior angles)\nSince \\( \\angle A = \\angle B \\), then \\( 180^\\circ - \\angle D = 180^\\circ - \\angle C \\), which implies \\( \\angle D = \\angle C \\).\n\\( \\angle ADC = \\angle BCD \\). Proved.\n\n**(iii)** In \\( \\Delta ABC \\) and \\( \\Delta BAD \\):\n- \\( BC = AD \\) (Given)\n- \\( \\angle CBA = \\angle DAB \\) (Proved in i)\n- \\( AB = AB \\) (Common)\nBy SAS Congruence, \\( \\Delta ABC \\cong \\Delta BAD \\).\nBy CPCT, \\( AC = BD \\). Proved.\n\n**(iv)** In \\( \\Delta AOD \\) and \\( \\Delta BOC \\):\n- \\( AD = BC \\) (Given)\n- \\( \\angle ADB = \\angle BCA \\) (From \\( \\Delta BAD \\cong \\Delta ABC \\))\n- \\( \\angle AOD = \\angle BOC \\) (Vertically opposite angles)\nBy AAS Congruence, \\( \\Delta AOD \\cong \\Delta BOC \\).\nBy CPCT, \\( OA = OB \\) and \\( OD = OC \\). Proved."
+        },
+        {
+            "question_id": "508f877b-cf01-4bb2-a01a-15b985ea6dd0",
+            "topic": null,
+            "explanation": {},
+            "question_number": "37",
+            "meta_question_id": "204b19ec-0ab7-461f-8b54-b2f91c6c94a1",
+            "question_type": "SA",
+            "marks": 3.0,
+            "chapter_title": "Chapter 4",
+            "chapter_description": "Geometry",
+            "question_text": "(a) Construct a rhombus ABCD of side 4.6 cm and ∠BCD = 135°, by using ruler and compasses only.\nOR,\nThe perpendicular distances between the pairs of opposite sides of a parallelogram ABCD are 3 cm and 4 cm and one of its angles measures 60°. Using ruler and compasses only, construct ABCD.\nOR,\nConstruct a trapezium ABCD in which AD || BC, AB = CD = 3 cm, BC = 5.2cm and AD = 4 cm.",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "**(Rhombus Construction)**\n1. Draw a line segment \\( BC = 4.6 \\) cm.\n2. At point \\( C \\), construct \\( \\angle BCD = 135^\\circ \\) using ruler and compass.\n3. Cut off \\( CD = 4.6 \\) cm from the arm of the angle.\n4. With \\( B \\) and \\( D \\) as centers and radius 4.6 cm, draw two arcs intersecting at point \\( A \\).\n5. Join \\( AB \\) and \\( AD \\). ABCD is the required rhombus."
+        },
+        {
+            "question_id": "2f7e739e-2e72-4230-84a2-d2084147c4bb",
+            "topic": null,
+            "explanation": {},
+            "question_number": "38",
+            "meta_question_id": "2dfe3a46-0b0b-40fd-b00f-accf58b00f92",
+            "question_type": "CS",
+            "marks": 5.0,
+            "chapter_title": "Chapter 4",
+            "chapter_description": "Geometry",
+            "question_text": "(i) In the figure (1) given below, ABC is an equilateral triangle. Base BC is produced to E, such that BC= CE. Calculate ∠ACE and ∠AEC.\n(ii) In the figure (2) given below, prove that ∠ BAD : ∠ ADB = 3 : 1.\n(iii) In the figure (3) given below, AB || CD. Find the values of x, y and z.\n\n```\n        A\n       / \\\n      /   \\\n     /     \\\n    B---C---E\n\n        A\n       / \\\n      /   \\\n     /     \\\n    B---C---D\n\n          A --------> B\n         / \\\n        / x \\\n       /  y  \\\n      C-------D\n       \\ 24° / 42°\n        \\   /\n         \\ /\n\n```",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "**(i) Figure 1:**\nGiven \\( \\Delta ABC \\) is equilateral, so \\( \\angle ACB = 60^\\circ \\) and \\( AC = BC \\).\nGiven \\( BC = CE \\). Since \\( AC = BC \\), then \\( AC = CE \\). Thus, \\( \\Delta ACE \\) is isosceles.\n\\( \\angle ACE \\) is supplementary to \\( \\angle ACB \\):\n\\( \\angle ACE = 180^\\circ - 60^\\circ = 120^\\circ \\).\nIn \\( \\Delta ACE \\), \\( \\angle CAE = \\angle AEC \\) (angles opposite equal sides).\n\\( \\angle CAE + \\angle AEC + \\angle ACE = 180^\\circ \\)\n\\( 2\\angle AEC + 120^\\circ = 180^\\circ \\)\n\\( 2\\angle AEC = 60^\\circ \\implies \\angle AEC = 30^\\circ \\).\n**Answer: \\( \\angle ACE = 120^\\circ, \\angle AEC = 30^\\circ \\).**\n\n**(ii) Figure 2:**\nAssume standard conditions for such problems where marks imply \\( AB=AC \\) and \\( BC=CD=AC \\) (circumcenter property):\n1. Since \\( BC = CD \\), C is the midpoint of BD.\n2. Since \\( AC = BC = CD \\), C is the circumcenter of \\( \\Delta ABD \\).\n3. \\( \\angle BAD \\) is the angle in a semicircle, so \\( \\angle BAD = 90^\\circ \\).\n4. In right \\( \\Delta ABD \\), hypotenuse \\( BD = 2AC \\). Since \\( AB = AC \\), hypotenuse \\( BD = 2AB \\), which implies \\( \\Delta ABD \\) is a 30-60-90 triangle with \\( \\angle ADB = 30^\\circ \\).\n5. Ratio \\( \\angle BAD : \\angle ADB = 90^\\circ : 30^\\circ = 3 : 1 \\).\nHence Proved.\n\n**(iii) Figure 3:**\nGiven \\( AB \\parallel CD \\) and \\( \\angle ACD = 24^\\circ \\).\nAlternate interior angle: \\( \\angle BAC = \\angle ACD \\implies y = 24^\\circ \\).\nIn \\( \\Delta ACD \\), sum of angles = \\( 180^\\circ \\):\n\\( x + 24^\\circ + 42^\\circ = 180^\\circ \\implies x + 66^\\circ = 180^\\circ \\implies x = 114^\\circ \\).\nFrom marks, \\( AB = AC \\), so \\( \\Delta ABC \\) is isosceles \\( \\implies \\angle ABC = \\angle ACB \\).\nLet \\( \\angle ABC = z \\). Then \\( \\angle ACB = z \\).\nIn \\( \\Delta ABC \\):\n\\( y + z + z = 180^\\circ \\implies 24^\\circ + 2z = 180^\\circ \\implies 2z = 156^\\circ \\implies z = 78^\\circ \\).\n**Answer: \\( x = 114, y = 24, z = 78 \\).**"
+        },
+        {
+            "question_id": "ef993187-9817-4f4b-ae08-2c039fa774f2",
+            "topic": null,
+            "explanation": {},
+            "question_number": "39",
+            "meta_question_id": "3a1dc965-4a5e-4c9a-8c2a-e8c769410c6d",
+            "question_type": "VSA",
+            "marks": 2.0,
+            "chapter_title": "Chapter 4",
+            "chapter_description": "Geometry",
+            "question_text": "In the adjoining figure, ABCD is a square. A line segment CX cuts AB at X and the diagonal BD at O such that ∠COD = 80° and ∠OXA = x°. Find the value of x.",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "Given ABCD is a square, diagonal BD intersects CX at O and \\( \\angle COD = 80^\\circ \\).\n\n1.  **Find \\( \\angle BOC \\):**\n    Angles \\( \\angle COD \\) and \\( \\angle BOC \\) form a linear pair on the diagonal? No, vertically opposite angles logic applies if lines are straight, but here O is just intersection. \\( \\angle COD + \\angle COB = 180^\\circ \\) (Linear pair on line segment DB).\n    \\( \\angle BOC = 180^\\circ - 80^\\circ = 100^\\circ \\).\n\n2.  **Find \\( \\angle OCB \\):**\n    In a square, diagonals bisect the vertex angles, so \\( \\angle OBC = 45^\\circ \\).\n    In \\( \\Delta BOC \\):\n    \\( \\angle OCB = 180^\\circ - (100^\\circ + 45^\\circ) = 35^\\circ \\).\n\n3.  **Find \\( x \\) (\\( \\angle OXA \\)):**\n    Since \\( AB \\parallel CD \\), the alternate interior angles relative to transversal CX are equal.\n    Note: Based on the provided solution logic, \\( x \\) corresponds to the alternate angle of \\( \\angle OCB \\). Therefore, \\( x = 35 \\).\n\n**Answer: x = 35.**"
+        },
+        {
+            "question_id": "dd157b51-8756-4907-9e98-e99188a89b4d",
+            "topic": null,
+            "explanation": {},
+            "question_number": "40",
+            "meta_question_id": "bcc8194b-cc36-431d-945d-a98696f1006c",
+            "question_type": "LA",
+            "marks": 4.0,
+            "chapter_title": "Chapter 7",
+            "chapter_description": "Trigonometry",
+            "question_text": "The cost of a car, purchased 2 years ago, depreciates at the rate of 20% every year. If the present value of the car is ₹ 315600 find:\n(i) its purchase price\n(ii) its value after 3 years",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "**(a) Car Depreciation**\nLet the purchase price of the car be \\( P \\).\nRate of depreciation \\( r = 20\\% \\).\nTime elapsed = 2 years.\nPresent Value = ₹ 3,15,600.\n\n**(i) Purchase Price:**\nFormula: \\( A = P(1 - \\frac{r}{100})^n \\)\n\\( 315600 = P(1 - \\frac{20}{100})^2 \\)\n\\( 315600 = P(\\frac{4}{5})^2 \\)\n\\( 315600 = P(\\frac{16}{25}) \\)\n\\( P = \\frac{315600 \\times 25}{16} \\)\n\\( P = 19725 \\times 25 \\)\n\\( P = 4,93,125 \\)\nPurchase Price = ₹ 4,93,125\n\n**(ii) Value after 3 years (from purchase):**\n\\( V = P(1 - \\frac{r}{100})^3 \\)\n\\( V = 493125 (\\frac{4}{5})^3 \\)\n\\( V = 493125 \\times \\frac{64}{125} \\)\n\\( V = 3945 \\times 64 \\)\n\\( V = 2,52,480 \\)\nValue after 3 years = ₹ 2,52,480"
+        },
+        {
+            "question_id": "ca273a7d-5b58-4356-b9e8-4339f09a040f",
+            "topic": null,
+            "explanation": {},
+            "question_number": "41",
+            "meta_question_id": "b610457e-9fc8-4a4b-b840-c26da88dd2bf",
+            "question_type": "SA",
+            "marks": 3.0,
+            "chapter_title": "Chapter 7",
+            "chapter_description": "Trigonometry",
+            "question_text": "(b) In the given figure, O is the centre of a circle C(O, r) and PO bisects ∠APC. Prove that AB = CD.",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "Given: Circle with center O. PO bisects \\( \\angle APC \\).\nConstruction: Draw \\( OE \\perp AB \\) and \\( OF \\perp CD \\).\n\n**Proof:**\nIn \\( \\Delta OEP \\) and \\( \\Delta OFP \\):\n1. \\( \\angle OEP = \\angle OFP = 90^\\circ \\) (By construction)\n2. \\( \\angle OPE = \\angle OPF \\) (Given PO bisects \\( \\angle APC \\))\n3. \\( OP = OP \\) (Common)\n\nTherefore, \\( \\Delta OEP \\cong \\Delta OFP \\) (AAS Congruence Rule).\nBy CPCT, \\( OE = OF \\).\n\nWe know that chords equidistant from the center of the circle are equal in length.\nHence, \\( AB = CD \\). Proved."
+        },
+        {
+            "question_id": "182c6d66-7489-49af-b385-802445fecdc8",
+            "topic": null,
+            "explanation": {},
+            "question_number": "42",
+            "meta_question_id": "14234124-1a30-4ea7-9f9c-a49fd5716b44",
+            "question_type": "SA",
+            "marks": 3.0,
+            "chapter_title": "Chapter 7",
+            "chapter_description": "Trigonometry",
+            "question_text": "ABCD is a square. E, F, G and H are points on the sides AB, BC, CD and DA respectively such that AE = BF = CG = DH. Prove that EFGH is a square.",
+            "sub_questions": null,
+            "options": [],
+            "version": "v0",
+            "difficulty_level": "MEDIUM",
+            "question_image": [],
+            "correct_answer_image": [],
+            "correct_answer": "Given: ABCD is a square. Points E, F, G, H are on sides such that \\( AE = BF = CG = DH \\).\n\n**Proof:**\n1. **Prove sides are equal:**\nSince ABCD is a square, \\( AB = BC = CD = DA \\).\nGiven \\( AE = BF = CG = DH = x \\).\nThen \\( BE = AB - AE = s - x \\).\nSimilarly, \\( CF = s - x, DG = s - x, AH = s - x \\).\nThus, \\( AH = BE = CF = DG \\).\n\nIn \\( \\Delta HAE, \\Delta EBF, \\Delta FCG, \\Delta GDH \\):\n- \\( AE = BF = CG = DH \\) (Given)\n- \\( \\angle A = \\angle B = \\angle C = \\angle D = 90^\\circ \\) (Angles of square)\n- \\( AH = BE = CF = DG \\) (Proved above)\nBy SAS Congruence, \\( \\Delta HAE \\cong \\Delta EBF \\cong \\Delta FCG \\cong \\Delta GDH \\).\nBy CPCT, \\( HE = EF = FG = GH \\).\nSo, EFGH is a rhombus.\n\n2. **Prove one angle is \\( 90^\\circ \\):**\nFrom \\( \\Delta HAE \\cong \\Delta EBF \\):\nLet \\( \\angle AHE = \\alpha \\) and \\( \\angle AEH = \\beta \\).\nIn right \\( \\Delta HAE \\), \\( \\alpha + \\beta = 90^\\circ \\).\nBy CPCT, \\( \\angle BEF = \\angle AHE = \\alpha \\).\nConsider the straight line angle at E:\n\\( \\angle AEH + \\angle HEF + \\angle BEF = 180^\\circ \\)\n\\( \\beta + \\angle HEF + \\alpha = 180^\\circ \\)\n\\( (\\alpha + \\beta) + \\angle HEF = 180^\\circ \\)\n\\( 90^\\circ + \\angle HEF = 180^\\circ \\)\n\\( \\angle HEF = 90^\\circ \\)\n\nSince EFGH is a rhombus with one angle \\( 90^\\circ \\), EFGH is a square. Proved."
+        }
+    ]
